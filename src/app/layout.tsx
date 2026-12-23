@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Заявка № 853933 · Плазма",
+  title: "Заявка № 853933 · Плазма Онлайн",
   description: "Кабинет покупателя — состав заявки, подбор товаров и учебный счёт.",
   robots: { index: false, follow: false },
 };

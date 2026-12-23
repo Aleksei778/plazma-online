@@ -52,7 +52,7 @@ export function OrderOverview({ order, onConfirm }: { order: Order; onConfirm: (
             <p>{description[stage]}</p>
             {stage === "review" && <button className="review" onClick={onConfirm}>Подтвердить {positions(matchedCount)}</button>}
           </div>
-          <img className="illustration" src="/selection.svg" alt="" width="260" height="154" />
+          <img className="illustration" src="/product-selection.svg" alt="" width="260" height="154" />
         </div>
         <Progress active={active} />
       </section>

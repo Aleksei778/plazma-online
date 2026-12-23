@@ -115,7 +115,7 @@ export function Portal({ order }: { order: Order }) {
     <>
       <header className="top">
         <div className="wrap header-inner">
-          <div className="logo"><img src="/brand.svg" alt="" width="39" height="36" />Плазма</div>
+          <div className="logo"><img src="/plazma-online.svg" alt="Плазма Онлайн — расходники для резки и сварки" width="192" height="36" /></div>
           <nav aria-label="Кабинет покупателя">
             <button aria-current="page" onClick={() => open("orders")}><ClipboardList />Мои заявки</button>
             <button onClick={() => open("documents")}><FileText />Документы</button>
